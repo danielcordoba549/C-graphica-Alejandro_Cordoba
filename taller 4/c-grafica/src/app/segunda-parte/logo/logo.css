@@ -1,0 +1,13 @@
+:host {
+  display: inline-flex;
+}
+
+.logo {
+  background-color: #f4b400;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

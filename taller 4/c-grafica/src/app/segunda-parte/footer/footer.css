@@ -1,0 +1,17 @@
+.footer {
+  background-color: #f4b400;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-bloques {
+  display: flex;
+  justify-content: space-around;
+  gap: 16px;
+}
+
+.footer-bloques > * {
+  flex: 1;
+}

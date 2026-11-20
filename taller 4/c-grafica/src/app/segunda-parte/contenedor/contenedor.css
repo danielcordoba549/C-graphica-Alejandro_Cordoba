@@ -1,0 +1,14 @@
+.contenedor {
+  background-color: #3b6ec2;
+  padding: 12px;
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cuerpo-principal {
+  display: flex;
+  gap: 16px;
+  min-height: 360px;
+}

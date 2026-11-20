@@ -1,0 +1,15 @@
+:host {
+  display: flex;
+  flex: 1;
+}
+
+.content {
+  background-color: #6aa84f;
+  width: 100%;
+  min-height: 280px;
+  padding: 20px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

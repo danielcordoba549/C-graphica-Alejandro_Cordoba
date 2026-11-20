@@ -1,0 +1,125 @@
+:root {
+    --h2-color: #ff4900;
+    --h2-size: 2rem;
+
+    --p1-size: 16px;
+    --p1-color: #0093FF;
+    --p1-font: Arial, sans-serif;
+
+    --p2-size: 12px;
+    --p2-color: #c500ff;
+    --p2-font: 'Nerko One', cursive;
+
+    --link-color: #001bff;
+    --link-visited: #4CAF50;
+    --link-hover: #ff6600;
+
+    --th-bg: #000000;
+    --th-color: #ffffff;
+    --th-size: 1.5rem;
+
+    --row-alt-bg: #bec1c3;
+    --row-alt-color: #000000;
+    --row-alt-size: 1.5rem;
+
+    --row-mid-bg: #045795;
+    --row-mid-color: #ffffff;
+    --row-mid-size: 1.5rem;
+
+    --primary: #1A2849;
+    --primary-light: #3273A8;
+    --accent: #E5511A;
+    --dark: #0F172A;
+    --text: #333333;
+    --soft: #F0F4F8;
+    --border: #E2E8F0;
+    --radius: 8px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    color: var(--text);
+    background: #fff;
+}
+
+/* Estilos requeridos - Primera Parte */
+h2 {
+    color: var(--h2-color);
+    font-size: var(--h2-size);
+}
+
+p.p-arial {
+    font-size: var(--p1-size);
+    color: var(--p1-color);
+    font-family: var(--p1-font);
+}
+
+p.p-nerko {
+    font-size: var(--p2-size);
+    color: var(--p2-color);
+    font-family: var(--p2-font);
+}
+
+ul li a {
+    color: var(--link-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+ul li a:visited {
+    color: var(--link-visited);
+}
+
+ul li a:hover {
+    color: var(--link-hover);
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: var(--th-bg);
+    color: var(--th-color);
+    font-size: var(--th-size);
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+}
+
+tbody tr:nth-child(1),
+tbody tr:nth-child(3) {
+    background-color: var(--row-alt-bg);
+    color: var(--row-alt-color);
+    font-size: var(--row-alt-size);
+}
+
+tbody tr:nth-child(2) {
+    background-color: var(--row-mid-bg);
+    color: var(--row-mid-color);
+    font-size: var(--row-mid-size);
+}
+
+/* Utilidades de layout */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
